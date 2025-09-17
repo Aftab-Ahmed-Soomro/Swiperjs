@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Swiperjs</title>
+    <link
+    rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css"
+    />
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Slider main container -->
+    <div class="swiper">
+    <!-- Additional required wrapper -->
+    <div class="swiper-wrapper">
+        <!-- Slides -->
+        <div class="swiper-slide">
+            <img style="object-fit: cover; width: 100%;" src="images/Legion-Most-Powerful-X-Men.jpg" alt="">
+        </div>
+        <div class="swiper-slide">
+            <img style="object-fit: cover; width: 100%;" src="images/Marvel-Comics-Knull.jpeg" alt="">
+        </div>
+        <div class="swiper-slide">
+            <img style="object-fit: cover; width: 100%;" src="images/Most-Powerful-Marvel-Characters-Of-All-Time.jpg" alt="">
+        </div>
+        <div class="swiper-slide">
+            <img style="object-fit: cover; width: 100%;" src="images/Most-Powerful-Marvel-Characters-Of-All-Time.jpg" alt="">
+        </div>
+        <div class="swiper-slide">
+            <img style="object-fit: cover; width: 100%;" src="images/Most-Powerful-Marvel-Characters-Of-All-Time.jpg" alt="">
+        </div>
+        ...
+    </div>
+    <!-- If we need pagination -->
+    <div class="swiper-pagination"></div>
+
+    <!-- If we need navigation buttons -->
+    <div class="swiper-button-prev"></div>
+    <div class="swiper-button-next"></div>
+
+    <!-- If we need scrollbar -->
+    <div class="swiper-scrollbar"></div>
+    </div>
+    
+    <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+    <script>
+        const swiper = new Swiper('.swiper', {
+        // Optional parameters
+        direction: 'horizontal',
+        loop: true,
+        slidesPerView: 1,
+
+        // If we need pagination
+        pagination: {
+            el: '.swiper-pagination',
+        },
+
+        // Navigation arrows
+        navigation: {
+            nextEl: '.swiper-button-next',
+            prevEl: '.swiper-button-prev',
+        },
+
+        // And if we need scrollbar
+        scrollbar: {
+            el: '.swiper-scrollbar',
+        },
+
+        autoplay: {
+            delay: 1000
+        },
+
+        breakpoints: {
+            320 : {
+                slidesPerView : 2
+            } 
+        }
+        });
+    </script>
+</body>
+</html>
